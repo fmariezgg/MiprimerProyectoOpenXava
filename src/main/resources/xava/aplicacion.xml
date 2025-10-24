@@ -1,0 +1,20 @@
+<?xml version = "1.0" encoding = "ISO-8859-1"?>
+
+<!DOCTYPE aplicacion SYSTEM "dtds/aplicacion.dtd">
+
+<aplicacion nombre="uam_app"> 
+	
+	<!--
+	Un m?dulo por defecto se asume para cada
+	controlador en <modulo-defecto/>
+	-->
+	<modulo-defecto>		  
+		<controlador nombre="Typical"/>		
+	</modulo-defecto>
+	
+	<!-- M?dulos definidos -->
+	<modulo nombre="Carrera">
+		<modelo nombre="Carrera"/>
+	</modulo>
+
+</aplicacion>
